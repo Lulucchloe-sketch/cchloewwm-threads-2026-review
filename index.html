@@ -230,6 +230,19 @@ h1,h2{font-weight:900;line-height:1.12;margin:0;letter-spacing:-.01em}
 .month h2 .countbadge{margin-left:8px;border:1.5px solid #141410;padding-left:14px;padding-right:14px}
 .cell .meta .ex{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 </style>
+
+<style>
+/* v10 fixes */
+.month .mmood{max-width:none;width:100%}
+.rhythm p{max-width:none;width:100%}
+@media(min-width:760px){.grid.sparse,.grid.mid,.grid.peak{grid-template-columns:repeat(3,1fr)}}
+/* content-visibility paint containment clipped offset shadows into black corner triangles */
+.station,.summary{content-visibility:visible;contain-intrinsic-size:none}
+.card,.qblock,.topstats,.cell,.cslides,.coverfig img{border-radius:22px;background-clip:padding-box}
+.cell{border-radius:14px;overflow:hidden}
+.cslides{overflow:hidden}
+.station.active .card{box-shadow:7px 7px 0 var(--ink)}
+</style>
 </head>
 <body>
 <div class="app">
@@ -255,7 +268,7 @@ h1,h2{font-weight:900;line-height:1.12;margin:0;letter-spacing:-.01em}
   </section>
 
   <section class="rhythm"><h2>這一年的節奏</h2>
-<p>像一件產品慢慢長大：1–2 月還未開始，3、4 月靜靜起步，每月十幾篇；5 月衝上高峰，一個月 49 篇，6 月 39 篇；之後慢慢回落到每月二十篇上下，年尾再安靜下來。下面每個月，先是精選原文，然後是「其他內容」——篇數留在柱狀圖和每個月的標題裏，節奏一眼就看得出來。</p>
+<p>像累積日記慢慢長大：從 3、4 月靜靜起步，每月十幾篇；5 月衝上高峰，一個月 49 篇，6 月 39 篇；年尾工作繁忙，就安靜下來了。下面每個月，先是精選原文，然後是「其他內容」，節奏一眼就看得出來。</p>
 <div class="bars"><div class="bar"><b>0</b><i style="height:3%"></i></div><div class="bar"><b>0</b><i style="height:3%"></i></div><div class="bar"><b>12</b><i style="height:19.10204081632653%"></i></div><div class="bar"><b>14</b><i style="height:22.285714285714285%"></i></div><div class="bar peak"><b>49</b><i style="height:78.0%"></i></div><div class="bar"><b>39</b><i style="height:62.08163265306123%"></i></div><div class="bar"><b>27</b><i style="height:42.97959183673469%"></i></div><div class="bar"><b>25</b><i style="height:39.79591836734694%"></i></div><div class="bar"><b>28</b><i style="height:44.57142857142857%"></i></div><div class="bar"><b>23</b><i style="height:36.61224489795919%"></i></div><div class="bar"><b>14</b><i style="height:22.285714285714285%"></i></div><div class="bar"><b>19</b><i style="height:30.24489795918367%"></i></div></div><div class="barlabels"><span>1月</span><span>2月</span><span>3月</span><span>4月</span><span>5月</span><span>6月</span><span>7月</span><span>8月</span><span>9月</span><span>10月</span><span>11月</span><span>12月</span></div></section><main class="journey" id="journey">
     <div class="jfill" id="jfill"></div>
 
